@@ -1,0 +1,5 @@
+{
+    "sketch": "motor-speed.ino",
+    "output": "build",
+    "board": "arduino:avr:uno"
+}

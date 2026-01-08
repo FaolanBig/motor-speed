@@ -1,0 +1,6 @@
+#line 1 "/home/fb/repos/motor-speed/.vscode/arduino.json"
+{
+    "sketch": "motor-speed.ino",
+    "output": "build",
+    "board": "arduino:avr:uno"
+}
